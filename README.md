@@ -1,3 +1,12 @@
+---
+name:          "README.md"
+description:   "todo manager CLI的網頁儀表板"
+created_date:  "2026/06/18 10:00:00"
+modified_date: "2026/06/18 10:00:00"
+project_version: "1.0.0"
+document_version: "1.0.0"
+agent_sign: ['gemini cli/current_agent']
+---
 # todo manager CLI的網頁儀表板
 ## 技術實做：
 呈現目前 todomgr所構建的待辦事項資料庫，
